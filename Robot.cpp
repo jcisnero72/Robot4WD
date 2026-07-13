@@ -2,7 +2,7 @@
 
 #include "Robot.h"
 
-Robot::Robot()
+Robot::Robot() // Constructor to initialize the Robot class with four motors and an ultrasonic sensor
     : M1(18,19),
       M2(20,21),
       M3(6,7),
@@ -12,7 +12,7 @@ Robot::Robot()
 
 }
 
-void Robot::init()
+void Robot::init() // Initialize the robot by initializing the motors and the ultrasonic sensor
 {
     M1.init();
     M2.init();

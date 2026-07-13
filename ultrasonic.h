@@ -1,4 +1,4 @@
-#ifndef ULTRASONIC_H
+#ifndef ULTRASONIC_H // Define the Ultrasonic header file 
 #define ULTRASONIC_H
 
 #include "pico/stdlib.h"
@@ -16,7 +16,7 @@ public:
 
     void init();
 
-    float getDistance();
+    float getDistance(); 
 
 };
 
